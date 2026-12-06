@@ -1,22 +1,24 @@
 ```
 +--------+------------+
-| v1.4.0 | ????-??-?? |  -  V PLÁNU
+| v1.4.0 | ??-??-???? |
 +--------+------------+
+|      VE VÝVOJI      |
++---------------------+
 
 
 NOVINKY:
 
 1) nové instalační balíčky:
-   - macOS (+ ikona pro macOS 27):
-       DMG      [Universal] [AArch64] [x86-64]
-       APP      [Universal] [AArch64] [x86-64]
+   - macOS (+ ikona pro macOS 27 v Icon Composeru):
+       DMG      [Universal]
+       APP      [Universal]
        binárky  [Universal] [AArch64] [x86-64]
    - Linux:
        DEB      [x86-64] [AArch64]
        RPM      [x86-64] [AArch64]
 
-2) externí soubory ve standardních adresářích
-   (Windows, Linux, macOS)
+2) externí soubory ve standardních adresářích dle OS
+   (Linux, macOS, Windows)
 
 3) úpravy v názvech a zkratkách přepínačů,
    vylepšené zpracování argumentů

@@ -13,4 +13,12 @@
 ./sibenice-win64.exe:       PE32+ executable for MS Windows 6.00 (GUI), x86-64, 7 sections
 ./sibenice-winArm64.exe:    PE32+ executable for MS Windows 6.02 (GUI), ARM64, 7 sections
 
+
++--------------+--------+------------+
+| Hra Sibenice | v1.4.0 | VE  VÝVOJI |
++--------------+--------+------------+
+
+./sibenice-mac64:           Mach-O 64-bit executable x86_64
+./sibenice-macArm64:        Mach-O 64-bit executable arm64
+./sibenice-macUni:          Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64:Mach-O 64-bit executable arm64]
 ./wasm/sibenice-wasm.wasm:  WebAssembly (wasm) binary module version 0x1 (MVP)

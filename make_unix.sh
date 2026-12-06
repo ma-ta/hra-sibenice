@@ -11,7 +11,7 @@
 #  (UN*X / BASH|ZSH / GCC|CLANG)     #
 #                                    #
 #  autor:  Martin TABOR (Ma-TA)      #
-#  datum:  2026-10-21                #
+#  datum:  2026-12-06                #
 #                                    #
 ######################################
 
@@ -22,10 +22,10 @@
 
 
 # nazev spustitelneho souboru
-  # sibenice-linux64 / -linux32  / -linuxArm64 / -linuxArm / -linuxRV64 / -...
-  # -fbsd64  / -fbsd32   / -fbsdArm64  / -...
-  # -mac64   / -macArm64 / -...
-  # -android (Termux)    / -...
+  # sibenice-linux64 / -linux32 / -linuxArm64 / -linuxArm / -linuxRV64 / -...
+  # -fbsd64 / -fbsd32 / -fbsdArm64 / -...
+  # -macArm64 / -mac64 / -macUni / -...
+  # -android (Termux) / -...
   bin_nazev='test-unix'
 
 # parametry prekladace (prevezme i argumenty skriptu $1, $2, ...)
@@ -45,7 +45,9 @@
   # pro macOS je mozne vyuzit prepinace:
     # [-arch arm64] pro Silicon, [-arch x86_64] pro Intel,
     # a nasledne vytvorit jedinou Universal binarku:
-    # [lipo -create -output sibenice-macUni sibenice-macArm64 sibenice-mac64]
+    # [lipo -create sibenice-macArm64 sibenice-mac64 -output sibenice-macUni]
+    # nebo rovnou kompilovat s prepinaci:
+    # [-arch arm64 -arch x86_64]
 
   # prikaz pro spusteni prekladace vc. parametru (cc/gcc/clang apod.)
   CC='cc '$cc_param

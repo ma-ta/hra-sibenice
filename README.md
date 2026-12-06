@@ -26,15 +26,16 @@
 
 | Platforma       | <span title="Instalátor">💽</span> | x86-64          | x86<br>32-bit  | x86<br>16-bit      | ARM64<br>(AArch64) | ARM 32-bit<br>(armhf) | RISC-V<br>(riscv64) | <span title="WebAssembly">Wasm<br>(wasm32)</span>
 |-----------------|------------------------------------|-----------------|----------------|--------------------|--------------------|-----------------------|---------------------|--------------------------------------------------
-| 🪟&nbsp;Windows | ✅                                 | ✅             | ✅             |                    | ✅️                 |                       |                     |
-| 🍎&nbsp;macOS   |                                    | ☑️&nbsp;v1.1.0  |                |                    | ☑️&nbsp;v1.1.0     |                       |                     |
-| 🐧&nbsp;Linux   |                                    | ✅              | ✅            |                    | ✅                 | ✅                   | ✅                  |
+| 🪟&nbsp;Windows | ✅                                 | ✅              | ✅              |                    | ✅️                 |                       |                     |
+| 🍎&nbsp;macOS   |                                    | 🎲              |                |                    | 🎲                  |                       |                     |
+| 🐧&nbsp;Linux   |                                    | ✅              | ✅             |                     | ✅                 | ✅                    | ✅                  |
 | 🤖&nbsp;Android |                                    |                 |                |                    | ✅                 |                       |                     |
-| 😈&nbsp;FreeBSD |                                    | ☑️&nbsp;v1.3.1  | ☑️&nbsp;v1.3.1 |                    | ☑️&nbsp;v1.3.1    |                       |                     |
+| 😈&nbsp;FreeBSD |                                    | ☑️&nbsp;v1.3.1  | ☑️&nbsp;v1.3.1 |                    | ☑️&nbsp;v1.3.1      |                       |                     |
 | 💾&nbsp;DOS     |                                    |                 | ☑️&nbsp;v1.3.1 | ✅️                 |                    |                       |                     |
-| 🌐&nbsp;Web     |                                    |                 |                |                    |                    |                       |                     | ✅
+| 🌐&nbsp;Web     |                                    |                 |                |                    |                    |                       |                     | 🎲
 
 > **Legenda:**  
+🎲&nbsp;–&nbsp;vývojová verze: **1.4.0**,  
 ✅&nbsp;–&nbsp;aktuální verze: **1.3.2**,  
 ☑️&nbsp;–&nbsp;starší verze,  
 💽&nbsp;–&nbsp;dostupný user-friendly (🐤 BFU) instalátor ve složce [bin-setup](https://github.com/ma-ta/hra-sibenice/tree/v1.3.2/bin-setup).
@@ -67,7 +68,7 @@ Nativní 16-bit verze běží samostatně.
 #### Použité kompilátory *(platformy)*:
 - UN*X:
   - 🐧&nbsp;(2026-02-18)&nbsp;&nbsp;Ubuntu 26.04 LTS *(GCC 15.2.0) &ndash; [x86] [x86-64] [AArch64] [armhf] [riscv64]*
-  - 🍎&nbsp;macOS 15.4 *(Apple Clang 17.0.0) &ndash; [x86-64] [AArch64] [Universal]*
+  - 🍎&nbsp;(2026-12-06 | <span title="beta">🎲</span>)&nbsp;&nbsp;macOS 27.2 *(Apple Clang 21.0.0) &ndash; [x86-64] [AArch64] [Universal]*
   - 😈&nbsp;FreeBSD 14.3 *(Clang 19.1.7) &ndash; [x86] [x86-64] [AArch64]*
   - 🤖&nbsp;(2026-01-07)&nbsp;&nbsp;Android 16/Termux 2026.01.07 *(Clang 21.1.8) &ndash; [AArch64]*
 - 🪟&nbsp;Win:
@@ -77,7 +78,7 @@ Nativní 16-bit verze běží samostatně.
     - (2026-01-07)&nbsp;&nbsp;*(Open Watcom 1.9) &ndash; [x86 16-bit]*
     - (2025-07-04)&nbsp;&nbsp;*(DJGPP GCC 12.2.0) &ndash; [x86 32-bit]*
 - 🌐&nbsp;Web:
-  - (2026-02-18)&nbsp;&nbsp;Wasm *(Emscripten 5.0.1) &ndash; [wasm32]*
+  - (2026-12-06 | <span title="beta">🎲</span>)&nbsp;&nbsp;Wasm *(Emscripten 7.0.2) &ndash; [wasm32]*
 
 ### Snímky obrazovky
 
