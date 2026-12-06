@@ -36,7 +36,7 @@ Obsah aktualni slozky (nemusi byt kompletni):
  sibenice-linuxRV64   - platforma GNU/Linux (64-bit, riscv64)  (program)
  sibenice-macArm64    - platforma macOS     (Apple, AArch64)   (program)
  sibenice-mac64       - platforma macOS     (Intel, x86-64)    (program)
- sibenice-macUni      - platforma macOS     (Universal)        (program)
+ sibenice-macUni      - platforma macOS     (Universal bin)    (program)
  sibenice-win64.exe   - platforma Windows   (64-bit, x86-64)   (program)
  sibenice-win32.exe   - platforma Windows   (32-bit, x86)      (program)
  sibenice-winArm64    - platforma Windows   (64-bit, AArch64)  (program)
