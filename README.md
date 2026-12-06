@@ -85,7 +85,7 @@ Nativní 16-bit verze běží samostatně.
 [Všechny dostupné screenshoty zde](https://github.com/ma-ta/hra-sibenice/tree/v1.3.2/res/screenshots)
 
 <figure>
-  <figcaption>macOS 15.4 (Sequoia) Terminal&nbsp;&ndash;&nbsp;obrazovka hry (v1.1.0):</figcaption>
+  <figcaption>macOS 27.2 (Golden Gate) Terminal&nbsp;&ndash;&nbsp;obrazovka hry (v1.4.0):</figcaption>
   <img src="res/screenshots/hra-macos.png" alt="Šibenice - macOS 15.4 Terminal&nbsp;&ndash;&nbsp;obrazovka hry">
 </figure>
 
