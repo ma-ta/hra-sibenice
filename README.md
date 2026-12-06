@@ -21,18 +21,18 @@
 - **⬇️&nbsp;[Stáhnout instalátor pro Windows&nbsp;🪟](//github.com/ma-ta/hra-sibenice/releases/download/v1.3.2/sibenice-setupwin.exe)**
 - ⬇️&nbsp;Stáhnout All-in-1 balíček (všechny binárky): 
   [TAR.GZ](//github.com/ma-ta/hra-sibenice/releases/download/v1.3.2/sibenice-bin.tar.gz)&nbsp;📦, 
-  [ZIP](//github.com/ma-ta/hra-sibenice/releases/download/v1.3.2/sibenice-bin.zip)&nbsp;📦&nbsp;&nbsp;|&nbsp;&nbsp;<span title="verze 1.1.0 s binárkou pro macOS">*[v1.1.0 pro macOS](https://github.com/ma-ta/hra-sibenice/releases/tag/v1.1.0)*&nbsp;🍎</span><br>
+  [ZIP](//github.com/ma-ta/hra-sibenice/releases/download/v1.3.2/sibenice-bin.zip)&nbsp;📦&nbsp;&nbsp;|&nbsp;&nbsp;<span title="verze 1.4.0 (beta) pro macOS">*[v1.4.0 (beta) pro macOS](bin/sibenice-macUni)*&nbsp;🍎</span><br>
   (rozbalte stažený archiv a zvolte spustitelný [soubor](https://github.com/ma-ta/hra-sibenice/blob/v1.3.2/bin/#readme) dle vaší platformy):
 
 | Platforma       | <span title="Instalátor">💽</span> | x86-64          | x86<br>32-bit  | x86<br>16-bit      | ARM64<br>(AArch64) | ARM 32-bit<br>(armhf) | RISC-V<br>(riscv64) | <span title="WebAssembly">Wasm<br>(wasm32)</span>
 |-----------------|------------------------------------|-----------------|----------------|--------------------|--------------------|-----------------------|---------------------|--------------------------------------------------
 | 🪟&nbsp;Windows | ✅                                 | ✅              | ✅              |                    | ✅️                 |                       |                     |
-| 🍎&nbsp;macOS   |                                    | 🎲              |                |                    | 🎲                  |                       |                     |
+| 🍎&nbsp;macOS   |                                    | 🎲&nbsp;v1.4.0  |                |                    | 🎲&nbsp;v1.4.0     |                       |                     |
 | 🐧&nbsp;Linux   |                                    | ✅              | ✅             |                     | ✅                 | ✅                    | ✅                  |
 | 🤖&nbsp;Android |                                    |                 |                |                    | ✅                 |                       |                     |
 | 😈&nbsp;FreeBSD |                                    | ☑️&nbsp;v1.3.1  | ☑️&nbsp;v1.3.1 |                    | ☑️&nbsp;v1.3.1      |                       |                     |
 | 💾&nbsp;DOS     |                                    |                 | ☑️&nbsp;v1.3.1 | ✅️                 |                    |                       |                     |
-| 🌐&nbsp;Web     |                                    |                 |                |                    |                    |                       |                     | 🎲
+| 🌐&nbsp;Web     |                                    |                 |                |                    |                    |                       |                     | 🎲&nbsp;v1.4.0
 
 > **Legenda:**  
 🎲&nbsp;–&nbsp;vývojová verze: **1.4.0**,  
@@ -68,7 +68,7 @@ Nativní 16-bit verze běží samostatně.
 #### Použité kompilátory *(platformy)*:
 - UN*X:
   - 🐧&nbsp;(2026-02-18)&nbsp;&nbsp;Ubuntu 26.04 LTS *(GCC 15.2.0) &ndash; [x86] [x86-64] [AArch64] [armhf] [riscv64]*
-  - 🍎&nbsp;(2026-12-06 | <span title="beta">🎲</span>)&nbsp;&nbsp;macOS 27.2 *(Apple Clang 21.0.0) &ndash; [x86-64] [AArch64] [Universal]*
+  - 🍎&nbsp;(2026-12-06 | 🎲 v1.4.0 beta)&nbsp;&nbsp;macOS 27.2 *(Apple Clang 21.0.0) &ndash; [x86-64] [AArch64] [Universal]*
   - 😈&nbsp;FreeBSD 14.3 *(Clang 19.1.7) &ndash; [x86] [x86-64] [AArch64]*
   - 🤖&nbsp;(2026-01-07)&nbsp;&nbsp;Android 16/Termux 2026.01.07 *(Clang 21.1.8) &ndash; [AArch64]*
 - 🪟&nbsp;Win:
@@ -78,7 +78,7 @@ Nativní 16-bit verze běží samostatně.
     - (2026-01-07)&nbsp;&nbsp;*(Open Watcom 1.9) &ndash; [x86 16-bit]*
     - (2025-07-04)&nbsp;&nbsp;*(DJGPP GCC 12.2.0) &ndash; [x86 32-bit]*
 - 🌐&nbsp;Web:
-  - (2026-12-06 | <span title="beta">🎲</span>)&nbsp;&nbsp;Wasm *(Emscripten 7.0.2) &ndash; [wasm32]*
+  - (2026-12-06 | 🎲 v1.4.0 beta)&nbsp;&nbsp;Wasm *(Emscripten 7.0.2) &ndash; [wasm32]*
 
 ### Snímky obrazovky
 
