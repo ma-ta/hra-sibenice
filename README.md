@@ -99,13 +99,13 @@ Nativní 16-bit verze běží samostatně.
 </figure>
 
 <figure>
-  <figcaption>Herní statistiky:</figcaption>
-  <img src="res/screenshots/kronika.png" alt="Šibenice - Statistiky">
+  <figcaption>Informace o verzi (DOSBox Staging 0.83.1):</figcaption>
+  <img src="res/screenshots/prepinace-dos.png" alt="Šibenice - MS-DOS">
 </figure>
 
 <figure>
-  <figcaption>Informace o verzi (DOSBox-X 2026.12.01):</figcaption>
-  <img src="res/screenshots/prepinace-dos.png" alt="Šibenice - MS-DOS">
+  <figcaption>Herní statistiky:</figcaption>
+  <img src="res/screenshots/kronika.png" alt="Šibenice - Statistiky">
 </figure>
 
 <figure>
