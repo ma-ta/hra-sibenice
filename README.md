@@ -99,7 +99,7 @@ Nativní 16-bit verze běží samostatně.
 </figure>
 
 <figure>
-  <figcaption>Informace o verzi (DOSBox Staging 0.83.1):</figcaption>
+  <figcaption>Informace o sestavení (DOSBox Staging):</figcaption>
   <img src="res/screenshots/prepinace-dos.png" alt="Šibenice - MS-DOS">
 </figure>
 
