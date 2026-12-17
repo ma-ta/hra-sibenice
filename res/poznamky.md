@@ -4,7 +4,11 @@
 +-------------+
 
 
-5) [v1.3.0]
+5) [v1.3.3]
+   a) barva pozadí se v Terminálu na macOS 27 zobrazuje špatně
+      (světlejší a tmavší plochy v různých oblastech obrazovky)
+
+4) [v1.3.0]
    d) (hádané slovo je v paměti dešifrované)
    c) nejsou vyřešeny možné kombinace přepínačů (-wc, -cw, ...)
    b) ne zcela správně implementovaný převod atributů příkazové řádky
@@ -16,18 +20,18 @@
       => vysoká režie u volání příkazu system() v DOSu
       => tj. využít raději conio.h nebo graph.h (Open Watcom)!
 
-4) [v1.2.1]
+3) [v1.2.1]
    poslední slovo ve slovníku musí být ukončeno novým řádkem ('\n'),
    jinak je vypsána chyba, že se nevešlo do bufferu (není načteno)
 
-3) při zadávání jména do kroniky může způsobit problémy, když uživatel
+2) při zadávání jména do kroniky může způsobit problémy, když uživatel
    použije jiné znaky než ASCII (chybné zarovnání na obr. statistik)
-2) není zajištěno, aby se v rámci kola nemohly ihned za sebou
-   opakovat stejné hlášky o výsledku tahu
-   (tzn. vyloučit poslední položku nebo změnit na carousel)
 
-1) není zajištěno, aby se v rámci kola/hry nemohla opakovat slova
-   (leč pseudonáhodná čísla jsou generována v rovnoměrném rozložení)
+1) b) není zajištěno, aby se v rámci kola nemohly ihned za sebou
+      opakovat stejné hlášky o výsledku tahu
+      (tzn. vyloučit poslední položku nebo změnit na carousel)
+   a) není zajištěno, aby se v rámci kola/hry nemohla opakovat slova
+      (leč pseudonáhodná čísla jsou generována v rovnoměrném rozložení)
 
 
 Hotovo:

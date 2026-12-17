@@ -6,4 +6,4 @@
 printf "npm v"
 npm -v
 echo "-----------"
-npm update
+npm ci  # stáhne závislosti projektu

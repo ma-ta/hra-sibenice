@@ -3,7 +3,7 @@
 # Konce radku v souboru musi byt reprezentovany znakem LF (nikoli CRLF)
 
 # Testovane prostredi pro sestaveni:
-#   - Ubuntu 26.04 LTS/Fedora 45/macOS 27 + Emscripten v7.0.2,
+#   - Ubuntu 26.04 LTS/Fedora 45/macOS 27 + Emscripten v7.0.5,
 #   - npm v12.2.3: [xterm v6.0.0, xterm-pty v0.13.0]
 
 ######################################
@@ -12,7 +12,7 @@
 #  (UN*X / BASH|ZSH / EMSCRIPTEN     #
 #                                    #
 #  autor:  Martin TABOR (Ma-TA)      #
-#  datum:  2026-12-06                #
+#  datum:  2026-12-17                #
 #                                    #
 ######################################
 

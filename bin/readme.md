@@ -5,7 +5,7 @@
         |            games            S I _ E _ I C E         |
         |                                                     |
         +--------------------------+--------------------------+
-        |    (c) 2022-26  GPLv3    |          v1.4.0          |
+        |    (c) 2022-26  GPLv3    |          v1.3.3          |
         +--------------------------+--------------------------+
 
                              V i t e j t e
@@ -17,7 +17,7 @@ nezbytna pro spravny beh aplikace a pro ukladani hernich statistik.
 Ke  spusteni  tedy staci "poklikat" na binarni soubor odpovidajici vasi
 platforme (ve Windows) nebo dany soubor primo spustit v okne terminalu.
 Minimalni  rozmery  terminalu  jsou  73 zn. na sirku a 36 zn. na vysku,
-v DOSu nebo pri spusteni s prepinacem [-c] vystaci 73 x 25 znaku.
+v DOSu nebo pri spusteni s prepinacem [-m] vystaci 73 x 25 znaku.
 
 V  soucasne  dobe hra nepodporuje ceskou diakritiku a hadana slova jsou
 tedy zobrazena bez hacku a carek!
@@ -34,13 +34,14 @@ Obsah aktualni slozky (nemusi byt kompletni):
  sibenice-linuxArm64  - platforma GNU/Linux (64-bit, AArch64)  (program)
  sibenice-linuxArm    - platforma GNU/Linux (32-bit, armhf)    (program)
  sibenice-linuxRV64   - platforma GNU/Linux (64-bit, riscv64)  (program)
- sibenice-macArm64    - platforma macOS     (Apple, AArch64)   (program)
- sibenice-mac64       - platforma macOS     (Intel, x86-64)    (program)
+ sibenice-fbsdArm64   - platforma FreeBSD   (64-bit, AArch64)  (program)
  sibenice-macUni      - platforma macOS     (Universal bin)    (program)
+ sibenice-mac64       - platforma macOS     (Intel, x86-64)    (program)
+ sibenice-macArm64    - platforma macOS     (Apple, AArch64)   (program)
  sibenice-win64.exe   - platforma Windows   (64-bit, x86-64)   (program)
  sibenice-win32.exe   - platforma Windows   (32-bit, x86)      (program)
  sibenice-winArm64    - platforma Windows   (64-bit, AArch64)  (program)
- sibenice-android     - platforma Android   (64-bit, AArch64)  (program)
+ sibenice-droidArm64  - platforma Android   (64-bit, AArch64)  (program)
  sibe-dos.exe         - platforma DOS       (16-bit, x86)      (program)
 
 data/

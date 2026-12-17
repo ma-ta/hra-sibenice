@@ -5,9 +5,9 @@
          |            games            S I _ E _ I C E         |
          |                                                     |
          +--------------------------+--------------------------+
-         |    (c) 2022-26  GPLv3    |          v1.4.0          |
+         |    (c) 2022-26  GPLv3    |          v1.3.3          |
          +--------------------------+--------------------------+
-         |    SESTAVENI PROJEKTU    |        ????-??-??        |
+         |    SESTAVENI PROJEKTU    |        2026-12-17        |
          +--------------------------+--------------------------+
 
 
@@ -39,7 +39,7 @@
     - predem instalovat vyvojove nastroje:
       - Ubuntu  26.04 LTS  -> [sudo apt install build-essentials -y]
       - Fedora  45         -> [sudo dnf install gcc]
-      - FreeBSD 15.1       -> [pkg install -y bash]
+      - FreeBSD 15         -> [pkg install -y clang]
       - macOS   27         -> [xcode-select --install]
     - spustit [sh make.sh]
 
@@ -118,14 +118,18 @@
        (napr. disky .VMDK z VMware Workstation Pro lze otevrit pres 7-Zip).
 
 
-  varianta 1:
+  varianta 1  (prioritizovana):
     OPEN WATCOM (pro 16-bit binarku):  spustit skript [mk_dos16.bat]
-  varianta 2:
+  varianta 2  (alternativni):
     DJGPP GCC   (pro 32-bit binarku):  spustit skript [mk_dos32.bat]
 
-  varianta 3:
+  varianta 3  (cross kompilace):
+    -> Kompilator Open Watcom (resp. fork Open Watcom 2) lze vyuzit
+       i v modernich OS a binarku spustit v DOSu. Predkompilovany
+       balicek prekladace existuje napr. jako snap v Ubuntu.
+
     Ubuntu/Open Watcom + DOSBox-X (pro rychle ladeni)
-    a) nainstalovat [sudo snap install open-watcom],
+    a) nainstalovat [sudo snap install open-watcom --beta],
     b) kompilovat pomoci skriptu [make_unix2dos.sh],
     c) v DOSBox-X pripojit slozku [mount c .\bin] a spustit [test-dos.exe]
        nebo rovnou nainstalovat DOSBox-X v Ubuntu pomoci

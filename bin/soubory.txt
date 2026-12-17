@@ -1,24 +1,19 @@
 +--------------+--------+------------+
-| Hra Sibenice | v1.3.2 | 2026-02-18 |
+| Hra Sibenice | v1.3.3 | 2026-12-17 |
 +--------------+--------+------------+
 
 ./sibe-dos.exe:             MS-DOS executable, MZ for MS-DOS
-./sibenice-android:         ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /system/bin/linker64, for Android 30, built by NDK r29 (14206865), not stripped
-./sibenice-linux32:         ELF 32-bit LSB pie executable, Intel i386, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.2, BuildID[sha1]=5ab364c985b087ec5e2828160d35f9f5fa634dcc, for GNU/Linux 3.2.0, not stripped
-./sibenice-linux64:         ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=4294c1aacadd1338ce0686f4b885146e9a30c22c, for GNU/Linux 3.2.0, not stripped
-./sibenice-linuxArm:        ELF 32-bit LSB pie executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-armhf.so.3, BuildID[sha1]=7ecec50d88a416e1084bcae14ac69324ab52452a, for GNU/Linux 3.2.0, not stripped
-./sibenice-linuxArm64:      ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=d33ff7988ef1abb183b6b103ad81b9541c757ee9, for GNU/Linux 3.7.0, not stripped
-./sibenice-linuxRV64:       ELF 64-bit LSB pie executable, UCB RISC-V, RVC, double-float ABI, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-riscv64-lp64d.so.1, BuildID[sha1]=2e759479cfb8950e2bc67b9b67c06096ab97c1a9, for GNU/Linux 4.15.0, not stripped
+./sibenice-fbsdArm64:       ELF 64-bit LSB executable, ARM aarch64, version 1 (FreeBSD), dynamically linked, interpreter /libexec/ld-elf.so.1, for FreeBSD 15.2, FreeBSD-style, stripped
+./sibenice-linux32:         ELF 32-bit LSB pie executable, Intel i386, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.2, BuildID[sha1]=fd9b4ff61cb1d391f3bf63e90818b5d173e931b4, for GNU/Linux 3.2.0, not stripped
+./sibenice-linux64:         ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=8f756b9fddc369ac60323d43c2028e60ebb29822, for GNU/Linux 3.2.0, stripped
+./sibenice-linuxArm:        ELF 32-bit LSB pie executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-armhf.so.3, BuildID[sha1]=9479fb7c677620f59c57892c91bf8be93175d9c1, for GNU/Linux 3.2.0, not stripped
+./sibenice-linuxArm64:      ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=1f61c1da438754b578d1a6a41ab71a379a9dccba, for GNU/Linux 3.7.0, stripped
+./sibenice-linuxRV64:       ELF 64-bit LSB pie executable, UCB RISC-V, RVC, double-float ABI, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-riscv64-lp64d.so.1, BuildID[sha1]=5ac2f09b003837b25e7a6c530b7641253a82cd02, for GNU/Linux 4.15.0, not stripped
+./sibenice-mac64:           Mach-O 64-bit x86_64 executable, flags:<NOUNDEFS|DYLDLINK|TWOLEVEL|PIE>
+./sibenice-macArm64:        Mach-O 64-bit arm64 executable, flags:<NOUNDEFS|DYLDLINK|TWOLEVEL|PIE>
+./sibenice-macUni:          Mach-O universal binary with 2 architectures: [x86_64:\012- Mach-O 64-bit x86_64 executable, flags:<NOUNDEFS|DYLDLINK|TWOLEVEL|PIE>] [\012- arm64:\012- Mach-O 64-bit arm64 executable, flags:<NOUNDEFS|DYLDLINK|TWOLEVEL|PIE>]
 ./sibenice-win32.exe:       PE32 executable for MS Windows 6.00 (GUI), Intel i386, 6 sections
 ./sibenice-win64.exe:       PE32+ executable for MS Windows 6.00 (GUI), x86-64, 7 sections
 ./sibenice-winArm64.exe:    PE32+ executable for MS Windows 6.02 (GUI), ARM64, 7 sections
 
-
-+--------------+--------+------------+
-| Hra Sibenice | v1.4.0 | VE  VÝVOJI |
-+--------------+--------+------------+
-
-./sibenice-mac64:           Mach-O 64-bit executable x86_64
-./sibenice-macArm64:        Mach-O 64-bit executable arm64
-./sibenice-macUni:          Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64:Mach-O 64-bit executable arm64]
-./wasm/sibenice-wasm.wasm:  WebAssembly (wasm) binary module version 0x1 (MVP)
+./wasm/sibenice-wasm.wasm:  WebAssembly (wasm) binary version 0x1 (MVP module)

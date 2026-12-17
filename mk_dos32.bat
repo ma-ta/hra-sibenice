@@ -53,9 +53,10 @@ echo SESTAVUJI - Vypis chyb a udalosti:
 echo %oramovani%
 echo.
 
-rem :: nastaveni prostredi pro WATCOMC
+rem :: nastaveni prostredi pro DJGPP GCC
        set DJGPP=C:\DEVEL\DJGPP\DJGPP.ENV
        set PATH=C:\DEVEL\DJGPP\BIN;%PATH%
+       call C:\DEVEL\DJGPP\BIN\go32-v2.exe
 
 rem :: zkopiruje slozku data do slozky bin
        mkdir %out_dir%\data

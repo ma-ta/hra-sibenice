@@ -42,7 +42,7 @@
 
 #define NAZEV    "Hra Sibenice"
 #ifndef VERZE
-  #define VERZE  "1.4.X"
+  #define VERZE  "1.3.3"
 #endif
 #define WEB      "github.com/ma-ta/hra-sibenice"
 #define AUTOR    "Martin TABOR"
@@ -76,14 +76,6 @@
 #define ANSI_FORMAT  0    /* vypne formátování ESC sekvencemi */
 /* zapne obarvování pomocí modulu term_set */
 #define TERM_COLOR   1
-#ifdef OS_MAC
-/* v macOS 26 Terminal se objevují neestetické barevné artefakty
-   při obarvování pozadí - tj. světlejší a tmavší části */
-   #undef  TERM_COLOR
-   #define TERM_COLOR   0  /* vypne obarvování pomocí modulu term_set */
-   #undef  ANSI_FORMAT
-   #define ANSI_FORMAT  1  /* zapne formátování ESC sekvencemi */
-#endif
 
 /* nastavení okna terminálu */
 
@@ -174,7 +166,7 @@
 #define ARG_HLP_TXT1  "Seznam dostupnych prepinacu:\n"  \
                       /* [-? | --help] */  \
                       "  -" ARG_HLP_SIGN_1 ", --" ARG_HLP_SIGN_2 "\t  vypise (tento) seznam prepinacu\n"  \
-                      /* [-v | --ver] */  \
+                      /* [-v | --version] */  \
                       "  -" ARG_VER_SIGN_1 ", --" ARG_VER_SIGN_2 "\t  vypise informace o sestaveni\n"  \
                       /* [-n | --navod] */  \
                       "  -" ARG_MAN_SIGN_1 ", --" ARG_MAN_SIGN_2 "\t  zobrazi hlavni napovedu hry\n"  \

@@ -6,7 +6,7 @@
   #include <windows.h>
 #elif defined(OS_DOS)
    #include <dos.h>
-#elif (defined(OS_UNIX) && !defined(OS_MAC))
+#elif defined(OS_UNIX)
   #include <sys/ioctl.h>  /* pro term_size() */
   #include <unistd.h>     /* pro term_size() */
 #endif
@@ -53,9 +53,7 @@ static char system_prikaz[1000] = "";  /* textový buffer */
 
 #ifdef OS_UNIX
   static int xy_vychozi[2];  /* výchozí rozměry terminálu */
-  #ifndef OS_MAC
-    static struct winsize w_size;  /* struktura pro změnu velikosti UN*X terminálu */
-  #endif
+  static struct winsize w_size;  /* struktura pro změnu velikosti UN*X terminálu */
 #endif
 
 static term_color_bgfg term_bgfg = {
@@ -68,7 +66,7 @@ void term_barvy(term_color pozadi, term_color text)
 {
   #if TERM_SET == 1
 
-    if (term_set) {  /* nouzová dodělávka pro přepínač [-w] */
+    if (term_set) {  /* nouzová dodělávka pro přepínač [-b | --barvy] */
 
         /* barvy jsou již nastaveny */
         if (pozadi == term_bgfg.bg && text == term_bgfg.fg) {
@@ -80,7 +78,7 @@ void term_barvy(term_color pozadi, term_color text)
         }
 
 
-        #if defined(OS_DOS)
+        #if defined(OS_DOS)  /* pres prikaz [color [POZADI][POPREDI]] */
 
           snprintf(
             system_prikaz
@@ -228,6 +226,7 @@ bool term_title(const char *novy_titulek)
         printf(ansi_osc_title, novy_titulek);
       }
       ret_value = EXIT_SUCCESS;
+
     #elif defined(OS_WIN)
       // moderní Windows Terminal (fungují ESC, WinAPI nikoli)
       if (getenv("WT_SESSION")) {
@@ -240,6 +239,7 @@ bool term_title(const char *novy_titulek)
           ? (ret_value = EXIT_SUCCESS)
           : (ret_value = EXIT_FAILURE);
       }
+
     #elif defined(OS_DOS)
       /* funkce nic nedělá */
       ret_value = EXIT_SUCCESS;
@@ -305,7 +305,7 @@ bool term_size(int x, int y)
     // #ifdef OS_WIN
 
     #elif defined(OS_MAC)
-      /* řešení pro macOS via AppleScript */
+      /* řešení pro macOS skrze AppleScript */
 
       pom_ret_val = snprintf(
         system_prikaz,
@@ -360,7 +360,7 @@ void term_size_reset(void)
 
     #ifdef OS_MAC
 
-      /* změna velikosti okna (AppleScript) */
+      /* změna velikosti okna (skrze AppleScript) */
       term_size(xy_vychozi[1], xy_vychozi[0]);
 
     #elif defined(OS_UNIX)
@@ -400,9 +400,12 @@ void term_init(void)
         if (hwnd) {
         SetForegroundWindow(hwnd);
         }
-      #elif defined(OS_MAC)
-          xy_vychozi[0] = TERM_SET_RESET_WIDTH;   /* výchozí šířka terminálu */
-          xy_vychozi[1] = TERM_SET_RESET_HEIGHT;  /* výchozí výška terminálu */
+
+      #elif defined(OS_MAC)  /* (prohozené ws_row a ws_col) */
+          ioctl(STDOUT_FILENO, TIOCGWINSZ, &w_size);  /* inicializace struktury winsize */
+          xy_vychozi[0] = w_size.ws_row;  /* výchozí šířka terminálu */
+          xy_vychozi[1] = w_size.ws_col;  /* výchozí výška terminálu */
+
       #elif defined(OS_UNIX)
           ioctl(STDOUT_FILENO, TIOCGWINSZ, &w_size);  /* inicializace struktury winsize */
           xy_vychozi[0] = w_size.ws_col;  /* výchozí šířka terminálu */

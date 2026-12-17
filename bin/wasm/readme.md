@@ -5,8 +5,8 @@ ale je nutný přístup přes jakýkoli jednoduchý webový server.
 
 Např.
 - Python:  
-  [python -m http.server],
+  [`python3 -m http.server`],
 - Node.js (npm):  
-  [npx http-server .],
+  [`npx http-server .`],
 - Live Preview pro VS Code  
   [https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server].

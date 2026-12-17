@@ -1,6 +1,7 @@
 /*
- *  (c) 2025-26  Martin TÁBOR (github.com/ma-ta)
- *      Hra Šibenice v1.4.0
+ *  (c) 2025-26  Martin TÁBOR,
+ *      v rámci projektu Hra Šibenice
+ *      (https://github.com/ma-ta/hra-sibenice)
  *
  *  MODUL JE TŘEBA AKTIVOVAT DEFINOVÁNÍM SYMBOLICKÉ KONSTANTY:
  *  TERM_SET  1  (řešeno v globconf.h)
@@ -10,12 +11,12 @@
  *  - nastavení velikost okna (znaků na výšku a šířku,
  *    testováno na:
  *    - (1) Windows 11 (26H2):
- *          - Windows Console Host (ConHost.exe) via příkaz [mode]
+ *          - Windows Console Host (ConHost.exe) skrze příkaz [mode]
  *            (moderní Windows Terminal není podporován)
  *    - (2) macOS 27:
- *          - Terminal via AppleScript
+ *          - Terminal skrze AppleScript
  *  - nastavení typu fontu:
- *    pouze Windows Console Host (via WinAPI)
+ *    pouze Windows Console Host (skrze WinAPI)
  *
  *  Ve Windows vyžaduje kompilaci přes cl.exe s přepínači
  *  [/link] - následující přepínače interpretuje linker:
@@ -42,11 +43,6 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdbool.h>
-
-/* pro macOS: velikost terminálu po ukončení aplikace
-   (zjištění výchozí velikosti zatím není pro macOS implementováno) */
-#define TERM_SET_RESET_HEIGHT  80
-#define TERM_SET_RESET_WIDTH   24
 
 typedef enum {
    #if (defined(_WIN32) || defined(_WIN64) || defined(__DOS__) || defined(__MSDOS__) || defined(MSDOS))

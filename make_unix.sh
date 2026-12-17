@@ -2,7 +2,7 @@
 
 # Konce radku v souboru musi byt reprezentovany znakem LF (nikoli CRLF)
 
-# Testovane OS: Ubuntu 26.04 LTS, Fedora 45, FreeBSD 15.1, macOS 27,
+# Testovane OS: Ubuntu 26.04 LTS, Fedora 45, FreeBSD 15, macOS 27,
 #               Android 17/Termux v2026-10-09
 
 ######################################
@@ -11,7 +11,7 @@
 #  (UN*X / BASH|ZSH / GCC|CLANG)     #
 #                                    #
 #  autor:  Martin TABOR (Ma-TA)      #
-#  datum:  2026-12-06                #
+#  datum:  2026-12-17                #
 #                                    #
 ######################################
 
@@ -25,7 +25,7 @@
   # sibenice-linux64 / -linux32 / -linuxArm64 / -linuxArm / -linuxRV64 / -...
   # -fbsd64 / -fbsd32 / -fbsdArm64 / -...
   # -macArm64 / -mac64 / -macUni / -...
-  # -android (Termux) / -...
+  # -droidArm64 (Termux) / -...
   bin_nazev='test-unix'
 
 # parametry prekladace (prevezme i argumenty skriptu $1, $2, ...)
@@ -69,11 +69,12 @@
     # cross-kompilace pod FreeBSD x86-64 (od-komentovat radky nize)
       # x86 (i386, 32-bit):
         #CC='clang -m32 '$cc_param
-      # AArch64:
-        #fetch https://download.freebsd.org/ftp/releases/arm64/15.1-RELEASE/base.txz
+      # AArch64 (".../XX.X-RELEASE/..." -> XX.X upravit dle cisla vydani FreeBSD):
+        #fetch https://download.freebsd.org/ftp/releases/arm64/XX.X-RELEASE/base.txz
         #mkdir -p /opt/sysroot-aarch64
         #tar -xf base.txz --strip-components=1 -C /opt/sysroot-aarch64
-        #CC='clang --target=aarch64-unknown-freebsd15.1 --sysroot=/opt/sysroot-aarch64'
+        # "...-freebsdXX.X --sysroot=/..." -> XX.X upravit dle cisla vydani FreeBSD
+        #CC='clang --target=aarch64-unknown-freebsdXX.X --sysroot=/opt/sysroot-aarch64'
 
 
 # korenovy adresar se zdrojovymi kody

@@ -1,40 +1,31 @@
 ```
 +--------+------------+
-| v1.4.0 | ??-??-???? |
+| v1.3.3 | 2026-12-17 |
 +--------+------------+
-|      VE VÝVOJI      |
-+---------------------+
 
 
 NOVINKY:
 
-1) nové instalační balíčky:
-   - macOS (+ ikona pro macOS 27 v Icon Composeru):
-       DMG      [Universal]
-       APP      [Universal]
-       binárky  [Universal] [AArch64] [x86-64]
-   - Linux:
-       DEB      [x86-64] [AArch64]
-       RPM      [x86-64] [AArch64]
+1) obnovení podpory macOS:
+   - ikona pro macOS 27 v Icon Composeru,
+   - binárky  [Universal] [AArch64] [x86-64]
 
-2) externí soubory ve standardních adresářích dle OS
-   (Linux, macOS, Windows)
+2) drobné úpravy v názvech a zkratkách přepínačů
 
-3) úpravy v názvech a zkratkách přepínačů,
-   vylepšené zpracování argumentů
-
-4) Linux: vylepšen cheat skript (určen jen pro testování)
+3) Linux: vylepšen cheat skript (pro testování)
 
 
 OPRAVENÉ CHYBY:
 
-1) vylepšené chování v případech, kdy nelze otevřít
-   externí soubor
+1) náhrada řady nevhodných slov ve slovníku dict-cs.dat
 
-2) macOS: vyřešen problém s kompilací knihovny term_set.c
+2) lepší ošetření případů, kdy nelze otevřít
+   externí soubor (vypisují se chybové zprávy)
 
-3) macOS: dva různé odstíny barvy pozadí v Terminálu
-   (obarvování přepnuto na původní ANSI escape kódy)
+3) macOS: chyba při kompilaci knihovny term_set.c
+
+4) macOS: v term_set.c opraven kód na změnu rozměrů
+   okna Terminálu zpět na původní velikost po ukončení
 
 
 +--------+------------+

@@ -18,44 +18,44 @@
 
 ### Binárky ke stažení
 
-- **⬇️&nbsp;[Stáhnout instalátor pro Windows&nbsp;🪟](//github.com/ma-ta/hra-sibenice/releases/download/v1.3.2/sibenice-setupwin.exe)**
+- **⬇️&nbsp;[Stáhnout instalátor pro Windows&nbsp;🪟](//github.com/ma-ta/hra-sibenice/releases/download/v1.3.3/sibenice-setupwin.exe)**
 - ⬇️&nbsp;Stáhnout All-in-1 balíček (všechny binárky): 
-  [TAR.GZ](//github.com/ma-ta/hra-sibenice/releases/download/v1.3.2/sibenice-bin.tar.gz)&nbsp;📦, 
-  [ZIP](//github.com/ma-ta/hra-sibenice/releases/download/v1.3.2/sibenice-bin.zip)&nbsp;📦&nbsp;&nbsp;|&nbsp;&nbsp;<span title="verze 1.4.0 (beta) pro macOS">*[v1.4.0 (beta) pro macOS](bin/sibenice-macUni)*&nbsp;🍎</span><br>
-  (rozbalte stažený archiv a zvolte spustitelný [soubor](https://github.com/ma-ta/hra-sibenice/blob/v1.3.2/bin/#readme) dle vaší platformy):
+  [TAR.GZ](//github.com/ma-ta/hra-sibenice/releases/download/v1.3.3/sibenice-bin.tar.gz)&nbsp;📦, 
+  [ZIP](//github.com/ma-ta/hra-sibenice/releases/download/v1.3.3/sibenice-bin.zip)  
+  (rozbalte stažený archiv a zvolte spustitelný [soubor](https://github.com/ma-ta/hra-sibenice/blob/v1.3.3/bin/#readme) dle vaší platformy):
 
-| Platforma       | <span title="Instalátor">💽</span> | x86-64          | x86<br>32-bit  | x86<br>16-bit      | ARM64<br>(AArch64) | ARM 32-bit<br>(armhf) | RISC-V<br>(riscv64) | <span title="WebAssembly">Wasm<br>(wasm32)</span>
-|-----------------|------------------------------------|-----------------|----------------|--------------------|--------------------|-----------------------|---------------------|--------------------------------------------------
-| 🪟&nbsp;Windows | ✅                                 | ✅              | ✅              |                    | ✅️                 |                       |                     |
-| 🍎&nbsp;macOS   |                                    | 🎲&nbsp;v1.4.0  |                |                    | 🎲&nbsp;v1.4.0     |                       |                     |
-| 🐧&nbsp;Linux   |                                    | ✅              | ✅             |                     | ✅                 | ✅                    | ✅                  |
-| 🤖&nbsp;Android |                                    |                 |                |                    | ✅                 |                       |                     |
-| 😈&nbsp;FreeBSD |                                    | ☑️&nbsp;v1.3.1  | ☑️&nbsp;v1.3.1 |                    | ☑️&nbsp;v1.3.1      |                       |                     |
-| 💾&nbsp;DOS     |                                    |                 | ☑️&nbsp;v1.3.1 | ✅️                 |                    |                       |                     |
-| 🌐&nbsp;Web     |                                    |                 |                |                    |                    |                       |                     | 🎲&nbsp;v1.4.0
+| Platforma       | <span title="Instalátor">💽</span> | x64<br>(x86-64) | x86<br>32-bit  | x86<br>16-bit      | ARM64<br>(AArch64) | ARM<br>(armhf) | RISC-V<br>(riscv64) | <span title="WebAssembly">Wasm<br>(wasm32)</span>
+|-----------------|------------------------------------|-----------------|----------------|--------------------|--------------------|----------------|---------------------|--------------------------------------------------
+| 🪟&nbsp;Windows | ✅                                 | ✅               | ✅              |                    | ✅️                 |                |                     |
+| 🍎&nbsp;macOS   |                                    | ✅               |                |                    | ✅                  |               |                     |
+| 🐧&nbsp;Linux   |                                    | ✅               | ✅             |                     | ✅                 | ✅             | ✅                  |
+| 🤖&nbsp;Android |                                    |                  |                |                    | ✅                 |                 |                     |
+| 😈&nbsp;FreeBSD |                                    | ☑️&nbsp;v1.3.1   | ☑️&nbsp;v1.3.1  |                    | ✅                 |                |                     |
+| 💾&nbsp;DOS     |                                    |                  | ☑️&nbsp;v1.3.1 | ✅️                 |                    |                 |                     |
+| 🌐&nbsp;Web     |                                    |                  |                |                    |                    |                |                     | ✅
 
 > **Legenda:**  
-🎲&nbsp;–&nbsp;vývojová verze: **1.4.0**,  
-✅&nbsp;–&nbsp;aktuální verze: **1.3.2**,  
+✅&nbsp;–&nbsp;aktuální verze: **1.3.3**,  
 ☑️&nbsp;–&nbsp;starší verze,  
-💽&nbsp;–&nbsp;dostupný user-friendly (🐤 BFU) instalátor ve složce [bin-setup](https://github.com/ma-ta/hra-sibenice/tree/v1.3.2/bin-setup).
+💽&nbsp;–&nbsp;dostupný user-friendly (🐤 BFU) instalátor ve složce [bin-setup](https://github.com/ma-ta/hra-sibenice/tree/v1.3.3/bin-setup),  
+🎲&nbsp;–&nbsp;vývojová verze.
 
 **Další odkazy:**
 - [Přehled verzí &amp; changelog](//github.com/ma-ta/hra-sibenice/releases)
-- [Adresář s binárkami](https://github.com/ma-ta/hra-sibenice/tree/v1.3.2/bin)
+- [Adresář s binárkami](https://github.com/ma-ta/hra-sibenice/tree/v1.3.3/bin)
 
 
 ### Popis a stručné instrukce
 Známá <a title="Wikipedie" href="//cs.wikipedia.org/wiki/%C5%A0ibenice_(hra)">slovní hra</a> (alias Oběšenec, Kat, Hangman) založená na hádání jednotlivých písmen tajného slova.
 Program je napsán v jazyce C a pro jeho spuštění či sestavení by neměly být potřeba žádné dodatečné komponenty.
 
-- **[Základní instrukce k sestavení](https://github.com/ma-ta/hra-sibenice/blob/v1.3.2/how_make.md)**
-- [Nápověda ke hře](https://github.com/ma-ta/hra-sibenice/blob/v1.3.2/res/napoveda.md)
-- [Známé chyby a nápady na další vývoj](https://github.com/ma-ta/hra-sibenice/blob/v1.3.2/res/poznamky.md)
+- **[Základní instrukce k sestavení](https://github.com/ma-ta/hra-sibenice/blob/v1.3.3/how_make.md)**
+- [Nápověda ke hře](https://github.com/ma-ta/hra-sibenice/blob/v1.3.3/res/napoveda.md)
+- [Známé chyby a nápady na další vývoj](https://github.com/ma-ta/hra-sibenice/blob/v1.3.3/res/poznamky.md)
 
 #### Pozn. pro systém 🍎&nbsp;macOS
 Stažené binární soubory nejsou podepsané, proto je pravděpodobně bude možné spustit až po odebrání příslušného příznaku.<br>
-Např. příkazem: [xattr -d com.apple.quarantine sibenice-macUni].
+Např. příkazem: `xattr -d com.apple.quarantine sibenice-macUni`.
 
 #### Pozn. pro systém 🤖&nbsp;Android
 Hra byla sestavena a otestována v emulátoru terminálu [Termux](https://termux.dev/en/), který je možné
@@ -67,35 +67,34 @@ Nativní 16-bit verze běží samostatně.
 
 #### Použité kompilátory *(platformy)*:
 - UN*X:
-  - 🐧&nbsp;(2026-02-18)&nbsp;&nbsp;Ubuntu 26.04 LTS *(GCC 15.2.0) &ndash; [x86] [x86-64] [AArch64] [armhf] [riscv64]*
-  - 🍎&nbsp;(2026-12-06 | 🎲 v1.4.0 beta)&nbsp;&nbsp;macOS 27.2 *(Apple Clang 21.0.0) &ndash; [x86-64] [AArch64] [Universal]*
-  - 😈&nbsp;FreeBSD 14.3 *(Clang 19.1.7) &ndash; [x86] [x86-64] [AArch64]*
-  - 🤖&nbsp;(2026-01-07)&nbsp;&nbsp;Android 16/Termux 2026.01.07 *(Clang 21.1.8) &ndash; [AArch64]*
-- 🪟&nbsp;Win:
-  - (2026-02-18)&nbsp;&nbsp;Windows 11 25H2 *(MSVC 19.50.35724) &ndash; [x86] [x86-64] [AArch64]*
+  - 🐧&nbsp;(2026-12-17)&nbsp;&nbsp;Ubuntu 26.04 LTS *(GCC 15.2.0) &ndash; [x86] [x86-64] [AArch64] [armhf] [riscv64]*
+  - 🍎&nbsp;(2026-12-17)&nbsp;&nbsp;macOS 27.3 *(Apple Clang 21.0.0) &ndash; [x86-64] [AArch64] [Universal]*
+  - 😈&nbsp;(2026-12-17)&nbsp;&nbsp;FreeBSD 15.2 *(Clang 21.1.8) &ndash; [AArch64]*
+  - 🤖&nbsp;(2026-12-17)&nbsp;&nbsp;Android 17/Termux v2026-10-09 *(Clang 21.1.8) &ndash; [AArch64]*
+- 🪟&nbsp;WIN:
+  - (2026-12-17)&nbsp;&nbsp;Windows 11 26H2 *(MSVC 19.52.37032) &ndash; [x86] [x86-64] [AArch64]*
 - 💾&nbsp;DOS:
   - FreeDOS 1.4:
-    - (2026-01-07)&nbsp;&nbsp;*(Open Watcom 1.9) &ndash; [x86 16-bit]*
-    - (2025-07-04)&nbsp;&nbsp;*(DJGPP GCC 12.2.0) &ndash; [x86 32-bit]*
+    - (2026-12-17)&nbsp;&nbsp;*(Open Watcom 1.9) &ndash; [x86 16-bit]*
 - 🌐&nbsp;Web:
-  - (2026-12-06 | 🎲 v1.4.0 beta)&nbsp;&nbsp;Wasm *(Emscripten 7.0.2) &ndash; [wasm32]*
+  - (2026-12-17)&nbsp;&nbsp;WebAssembly *(Emscripten 7.0.5) &ndash; [wasm32]*
 
 ### Snímky obrazovky
 
-[Všechny dostupné screenshoty zde](https://github.com/ma-ta/hra-sibenice/tree/v1.3.2/res/screenshots)
+[Všechny dostupné screenshoty zde](https://github.com/ma-ta/hra-sibenice/tree/v1.3.3/res/screenshots)
 
 <figure>
-  <figcaption>macOS 27.2 (Golden Gate) Terminal&nbsp;&ndash;&nbsp;obrazovka hry:</figcaption>
-  <img src="res/screenshots/hra-macos.png" alt="Šibenice - macOS 15.4 Terminal&nbsp;&ndash;&nbsp;obrazovka hry">
+  <figcaption>macOS 27.3 (Golden Gate) Terminal&nbsp;&ndash;&nbsp;obrazovka hry:</figcaption>
+  <img src="res/screenshots/hra-macos.png" alt="Šibenice - macOS 27.3 Terminal&nbsp;&ndash;&nbsp;obrazovka hry">
 </figure>
 
 <figure>
-  <figcaption>Windows 11 (24H2)&nbsp;&ndash;&nbsp;obrazovka hry:</figcaption>
+  <figcaption>Windows 11 (26H2)&nbsp;&ndash;&nbsp;obrazovka hry:</figcaption>
   <img src="res/screenshots/hra-win.png" alt="Šibenice - Windows 11 (24H2)&nbsp;&ndash;&nbsp;obrazovka hry">
 </figure>
 
 <figure>
-  <figcaption>Webové rozhraní (Google Chrome 143):</figcaption>
+  <figcaption>Webové rozhraní (Google Chrome 159):</figcaption>
   <img src="res/screenshots/hra-web.png" alt="Šibenice - webový prohlížeč">
 </figure>
 
@@ -105,7 +104,7 @@ Nativní 16-bit verze běží samostatně.
 </figure>
 
 <figure>
-  <figcaption>Informace o verzi (DOSBox-X 2025.05.03):</figcaption>
+  <figcaption>Informace o verzi (DOSBox-X 2026.12.01):</figcaption>
   <img src="res/screenshots/prepinace-dos.png" alt="Šibenice - MS-DOS">
 </figure>
 

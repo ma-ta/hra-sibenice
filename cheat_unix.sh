@@ -15,10 +15,9 @@
 #                                    #
 ######################################
 
-# Verze        :  Hra Šibenice v1.4.0
 # Testovane OS :  Ubuntu 26.04 LTS, Fedora 45
 # Autor        :  Martin TABOR (Ma-TA)
-# Upraveno     :  2026-10-21
+# Upraveno     :  2026-12-17
 
 
 NAZEV="$1"  # nazev procesu

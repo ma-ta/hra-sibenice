@@ -387,7 +387,7 @@ static void zpracuj_argumenty(int argc, char *argv_orig[])
     exit(0);
   }
 
-  /* vypíše informace o sestavení [-v | --ver] */
+  /* vypíše informace o sestavení [-v | --version] */
   if (argc == 2 && (strcmp(ARG_SIGN_1 ARG_VER_SIGN_1, argv[1]) == 0
                     || strcmp(ARG_SIGN_2 ARG_VER_SIGN_2, argv[1]) == 0
                     || strcmp(ARG_SIGN_3 ARG_VER_SIGN_1, argv[1]) == 0
@@ -488,9 +488,11 @@ static void zpracuj_argumenty(int argc, char *argv_orig[])
 
 static void prepni_adresar(int argc, char *argv[])
 {
-  char lomitko[2]  = "";    /* podoba lomítka v závislosti na OS */
-  char cesta[1000] = "";    /* buffer pro uložení path */
-  char *p_char     = NULL;  /* pomocný ukazatel */
+  #define CESTA_SIZE  1000
+
+  char lomitko[2]        = "";    /* podoba lomítka v závislosti na OS */
+  char cesta[CESTA_SIZE] = "";    /* buffer pro uložení path */
+  char *p_char           = NULL;  /* pomocný ukazatel */
 
   /* nastavení podoby lomítka dle OS */
   #ifdef __DJGPP__
