@@ -58,8 +58,10 @@ Stažené binární soubory nejsou podepsané, proto je pravděpodobně bude mo�
 Např. příkazem: `xattr -d com.apple.quarantine sibenice-macUni`.
 
 #### Pozn. pro systém 🤖&nbsp;Android
-Hra byla sestavena a otestována v emulátoru terminálu [Termux](https://termux.dev/en/), který je možné
-nainstalovat z [Google Play](https://play.google.com/store/apps/details?id=com.termux&hl=cs) nebo přes alternativní obchod [F-Droid](https://f-droid.org/en/packages/com.termux/).
+**Hru je nutné spustit ze složky s binárkou &ndash; tzn. typicky `cd hra-sibenice && ./sibenice-droidArm64`!** Jinak hra nenajde soubory v podsložce [data](bin/data/).  
+Sestaveno a testováno v prostředí [Termux](https://termux.dev/en/), který je možné
+stáhnout z [Google Play](https://play.google.com/store/apps/details?id=com.termux&hl=cs)
+nebo přes alternativní obchod [F-Droid](https://f-droid.org/en/packages/com.termux/).
 
 #### Pozn. pro systémy typu 💾&nbsp;DOS
 U 32-bit binárky v případě zobrazení hlášky *"Load error: no DPMI - Get csdpmi\*.zip"* umístěte soubor [CWSDPMI.EXE](/bin/CWSDPMI.EXE) do stejného adresáře jako spustitelný soubor hry. Více o problematice např. [zde](//en.wikipedia.org/wiki/CWSDPMI) nebo [zde](https://sandmann.dotster.com/cwsdpmi/).  

@@ -5,8 +5,12 @@
 
 
 5) [v1.3.3]
-   a) barva pozadí se v Terminálu na macOS 27 zobrazuje špatně
+   b) [macOS]
+      barva pozadí se v Terminálu na macOS 27 zobrazuje špatně
       (světlejší a tmavší plochy v různých oblastech obrazovky)
+   a) [Android/Termux]
+      nefunguje automatické přepnutí pracovního adresáře - hra
+      nenajde složku DATA, pakliže není spuštěna z nadřazené složky
 
 4) [v1.3.0]
    d) (hádané slovo je v paměti dešifrované)
