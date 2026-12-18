@@ -35,9 +35,9 @@
 | 🌐&nbsp;Web     |                                    |                  |                |                    |                    |                |                     | ✅
 
 > **Legenda:**  
+💽&nbsp;–&nbsp;dostupný user-friendly (🐤 BFU) instalátor ve složce [bin-setup](https://github.com/ma-ta/hra-sibenice/tree/v1.3.3/bin-setup),  
 ✅&nbsp;–&nbsp;aktuální verze: **1.3.3**,  
 ☑️&nbsp;–&nbsp;starší verze,  
-💽&nbsp;–&nbsp;dostupný user-friendly (🐤 BFU) instalátor ve složce [bin-setup](https://github.com/ma-ta/hra-sibenice/tree/v1.3.3/bin-setup),  
 🎲&nbsp;–&nbsp;vývojová verze.
 
 **Další odkazy:**
