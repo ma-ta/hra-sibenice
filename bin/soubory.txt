@@ -1,8 +1,11 @@
 +--------------+--------+------------+
-| Hra Sibenice | v1.3.3 | 2026-12-17 |
+| Hra Šibenice | v1.3.3 | 2026-12-17 |
 +--------------+--------+------------+
 
+  > Výstup příkazu [file] v5.48 (Fedora 45):
+
 ./sibe-dos.exe:             MS-DOS executable, MZ for MS-DOS
+./sibenice-droidArm64:      ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /system/bin/linker64, for Android 30, built by NDK r29 (14206865), stripped
 ./sibenice-fbsdArm64:       ELF 64-bit LSB executable, ARM aarch64, version 1 (FreeBSD), dynamically linked, interpreter /libexec/ld-elf.so.1, for FreeBSD 15.2, FreeBSD-style, stripped
 ./sibenice-linux32:         ELF 32-bit LSB pie executable, Intel i386, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.2, BuildID[sha1]=fd9b4ff61cb1d391f3bf63e90818b5d173e931b4, for GNU/Linux 3.2.0, not stripped
 ./sibenice-linux64:         ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=8f756b9fddc369ac60323d43c2028e60ebb29822, for GNU/Linux 3.2.0, stripped
@@ -15,5 +18,4 @@
 ./sibenice-win32.exe:       PE32 executable for MS Windows 6.00 (GUI), Intel i386, 6 sections
 ./sibenice-win64.exe:       PE32+ executable for MS Windows 6.00 (GUI), x86-64, 7 sections
 ./sibenice-winArm64.exe:    PE32+ executable for MS Windows 6.02 (GUI), ARM64, 7 sections
-
 ./wasm/sibenice-wasm.wasm:  WebAssembly (wasm) binary version 0x1 (MVP module)
