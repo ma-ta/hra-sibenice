@@ -72,7 +72,7 @@ Nativní 16-bit verze běží samostatně.
   - 🐧&nbsp;(2026-12-17)&nbsp;&nbsp;Ubuntu 26.04 LTS *(GCC 15.2.0) &ndash; [x86] [x86-64] [AArch64] [armhf] [riscv64]*
   - 🍎&nbsp;(2026-12-17)&nbsp;&nbsp;macOS 27.3 *(Apple Clang 21.0.0) &ndash; [x86-64] [AArch64] [Universal]*
   - 😈&nbsp;(2026-12-17)&nbsp;&nbsp;FreeBSD 15.2 *(Clang 21.1.8) &ndash; [AArch64]*
-  - 🤖&nbsp;(2026-12-17)&nbsp;&nbsp;Android 17/Termux v2026-10-09 *(Clang 21.1.8) &ndash; [AArch64]*
+  - 🤖&nbsp;(2026-12-18)&nbsp;&nbsp;Android 17/Termux v2026-10-09 *(Clang 21.1.8) &ndash; [AArch64]*
 - 🪟&nbsp;WIN:
   - (2026-12-17)&nbsp;&nbsp;Windows 11 26H2 *(MSVC 19.52.37032) &ndash; [x86] [x86-64] [AArch64]*
 - 💾&nbsp;DOS:
