@@ -58,7 +58,7 @@ Stažené binární soubory nejsou podepsané, proto je pravděpodobně bude mo�
 Např. příkazem: `xattr -d com.apple.quarantine sibenice-macUni`.
 
 #### Pozn. pro systém 🤖&nbsp;Android
-Hru je nutné spustit ze složky s binárkou &ndash; tzn. typicky `cd hra-sibenice && ./sibenice-droidArm64`. Jinak hra nenajde soubory v podsložce [data](bin/data/).  
+Hru je nutné spustit ze složky s binárkou &ndash; tzn. typicky `cd sibenice-bin && ./sibenice-droidArm64`. Jinak hra nenajde soubory v podsložce [data](bin/data/).  
 Sestaveno a testováno v prostředí [Termux](https://termux.dev/en/), který je možné
 stáhnout z [Google Play](https://play.google.com/store/apps/details?id=com.termux&hl=cs)
 nebo přes alternativní obchod [F-Droid](https://f-droid.org/en/packages/com.termux/).
